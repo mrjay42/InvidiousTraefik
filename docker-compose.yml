@@ -1,8 +1,12 @@
 version: "3.8"
-############################################################################
+########################################################################################################################################################
+# MUST DO:
 # YOU HAVE TO REPLACE "youtube.domain.stream" WITH YOUR DOMAIN NAME <3
+# You have to replace "private_secured_network" which is the name of my docker network that Traefik is connected to, with the name of your docker network
+# CAN DO if you want:
 # NOTE THAT YOU CAN CHANGE THE KEYS, AND THE PASSWORDS TO NEW VALUES
-############################################################################
+
+########################################################################################################################################################
 services:
 
   invidious:
